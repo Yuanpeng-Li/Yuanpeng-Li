@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="t">
+<title id="t">Flappy-Bird-AI: a small round bird in side view, wing raised</title>
+<g fill="none" stroke="#71CD5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="11.75" cy="13.75" rx="7" ry="5.5"/>
+<path d="M18.35 12.25l3.4 1.5-3.4 1.5"/>
+<path d="M8.75 8.95C7.25 6.25 4.75 4.75 2.25 4.75c.5 3.5 3 6 6.5 7"/>
+<circle cx="15.25" cy="11.75" r="1" fill="#71CD5B" stroke="none"/>
+</g>
+</svg>
